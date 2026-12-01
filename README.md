@@ -1,6 +1,6 @@
 # kracht-it-beratung.de
 
-Statische Website der Kracht IT Beratung. Reines HTML/CSS, keine Abhängigkeiten, kein Build-Schritt.
+Statische Website der Kracht IT-Beratung. Reines HTML/CSS, keine Abhängigkeiten, kein Build-Schritt.
 
 - `index.html`: Startseite (Leistungen, Ablauf, Kontakt)
 - `impressum.html`, `datenschutz.html`: Rechtstexte
