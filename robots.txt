@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kracht-it-beratung.de/sitemap.xml
